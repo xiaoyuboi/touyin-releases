@@ -1,0 +1,19 @@
+name: 💡 功能建议 (Feature Request)
+description: 希望投音新增什么功能或优化体验？欢迎畅所欲言！
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你的使用场景与痛点
+      description: 这个功能想解决你日常使用中的什么不便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你期望的实现方式
+      description: 如果有具体的交互想法或参考示例，欢迎补充。
+    validations:
+      required: true

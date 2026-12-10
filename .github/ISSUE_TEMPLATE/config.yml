@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🌐 投音官方网站与下载
+    url: https://touyin.xiaoyuboi.com/
+    about: 访问官网获取各平台最新安装包
+  - name: 📖 技术支持与常见问题排查
+    url: https://touyin.xiaoyuboi.com/support/
+    about: 查看 Windows SmartScreen、虚拟驱动与权限引导
+  - name: 🔒 隐私政策
+    url: https://touyin.xiaoyuboi.com/privacy/
+    about: 了解投音 100% 本地加密、零数据收集承诺

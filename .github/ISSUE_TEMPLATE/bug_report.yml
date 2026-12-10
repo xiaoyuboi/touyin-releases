@@ -1,0 +1,55 @@
+name: 🐛 问题反馈 (Bug Report)
+description: 遇到连接异常、无声音、延迟或崩溃？按模板提供信息可帮我们最快定位修复。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: desktop_os
+    attributes:
+      label: 电脑端系统
+      options:
+        - macOS (Apple Silicon)
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - 未使用电脑端 / 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: mobile_os
+    attributes:
+      label: 手机端系统
+      options:
+        - iOS (iPhone)
+        - Android
+        - 未使用手机端 / 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: 连接方式
+      options:
+        - Wi-Fi 局域网
+        - 手机个人热点
+        - USB 数据线直连
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本号
+      placeholder: 例如：桌面端 v0.4.2，iOS v0.4.2 / Android v0.4.6
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请尽量详细描述发生了什么，以及如何稳定复现（可附截图）。
+      placeholder: |
+        1. 打开桌面端与手机端并连接成功
+        2. 点击「开启无线麦克风 / 无线音箱」
+        3. 实际现象：...
+        4. 预期现象：...
+    validations:
+      required: true
