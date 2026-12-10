@@ -33,15 +33,7 @@
     <a href="#-常见问题">❓ 常见问题</a> &nbsp;·&nbsp;
     <a href="https://github.com/xiaoyuboi/touyin-releases/issues">💬 反馈与建议</a>
   </p>
-
-  <br />
-
-  <a href="https://touyin.xiaoyuboi.com/">
-    <img src="assets/banner.jpg" alt="投音 Touyin 跨端无线音频中枢" width="100%" />
-  </a>
 </div>
-
-<br />
 
 > [!NOTE]
 > 本仓库为 **投音（Touyin）** 官方发布与用户反馈门户，负责托管桌面端（macOS / Windows）与 Android 安装包及版本更新日志，**不含软件源码**。遇到任何问题或有新想法，欢迎直接提交 [Issue](https://github.com/xiaoyuboi/touyin-releases/issues)。
