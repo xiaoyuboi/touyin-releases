@@ -16,16 +16,13 @@
 
   <p>
     <a href="https://github.com/xiaoyuboi/touyin-releases/releases/latest">
-      <img src="https://img.shields.io/github/v/release/xiaoyuboi/touyin-releases?style=flat-square&label=最新版本&color=0a84ff" alt="Latest Release" />
+      <img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v0.4.2-0a84ff?style=flat-square" alt="最新版本 v0.4.2" />
     </a>
     <a href="https://touyin.xiaoyuboi.com/">
-      <img src="https://img.shields.io/badge/平台-macOS%20%7C%20Windows%20%7C%20iOS%20%7C%20Android-111114?style=flat-square" alt="Platforms" />
+      <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows%20%7C%20iOS%20%7C%20Android-111114?style=flat-square" alt="支持平台" />
     </a>
-    <img src="https://img.shields.io/badge/延迟-~1ms%20USB%20%7C%2025ms%20Wi--Fi-30d158?style=flat-square" alt="Latency" />
-    <img src="https://img.shields.io/badge/隐私-100%25%20纯本地加密%20·%20零云端-ff9f0a?style=flat-square" alt="Local First" />
-    <a href="https://github.com/xiaoyuboi/touyin-releases/releases">
-      <img src="https://img.shields.io/github/downloads/xiaoyuboi/touyin-releases/total?style=flat-square&label=GitHub%20下载&color=6e40c9" alt="Total Downloads" />
-    </a>
+    <img src="https://img.shields.io/badge/%E5%BB%B6%E8%BF%9F-~1ms%20USB%20%7C%2025ms%20Wi--Fi-30d158?style=flat-square" alt="超低延迟" />
+    <img src="https://img.shields.io/badge/%E9%9A%90%E7%A7%81-100%25%20%E7%BA%AF%E6%9C%AC%E5%9C%B0%E5%8A%A0%E5%AF%86%20%C2%B7%20%E5%85%A8%E5%8A%9F%E8%83%BD%E5%85%8D%E8%B4%B9-ff9f0a?style=flat-square" alt="纯本地免费" />
   </p>
 
   <p>
@@ -80,13 +77,13 @@
 
 推荐优先使用**官方高速 CDN**（国内直连满速），也支持从 **GitHub Releases** 获取全部历史版本安装包：
 
-| 平台 | 最新版本 | 系统要求 | 国内高速下载（推荐） | GitHub 镜像 |
+| 平台 | 版本 | 系统要求 | 国内高速下载（推荐） | GitHub 镜像 |
 | :--- | :---: | :--- | :---: | :---: |
-| **macOS 桌面端** | `v0.4.2` | macOS 14.2+（Apple Silicon） | [下载 DMG（42.9 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.2-arm64.dmg) | [Release 附件](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
-| **Windows 安装版** | `v0.4.2` | Windows 10 / 11（64 位） | [下载 Setup.exe（23.8 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-setup.exe) | [Release 附件](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
-| **Windows 便携版** | `v0.4.2` | Windows 10 / 11（免安装） | [下载 Portable.zip](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-portable.zip) | [Release 附件](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
-| **Android 手机端** | `v0.4.6` | Android 8.0+ | [下载 APK（2.5 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.6-android.apk) | [Release 附件](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
-| **iOS 手机端** | `v0.4.2` | iOS 17.0+ | [官网安装指引（App Store 审核中）](https://touyin.xiaoyuboi.com/support/#ios) | — |
+| **macOS** | `v0.4.2` | macOS 14.2+ (Apple Silicon) | [下载 DMG（42.9 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.2-arm64.dmg) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
+| **Windows 安装版** | `v0.4.2` | Windows 10 / 11 (x64) | [下载 Setup.exe（23.8 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-setup.exe) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
+| **Windows 便携版** | `v0.4.2` | Windows 10 / 11 (免安装) | [下载 Portable.zip](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-portable.zip) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
+| **Android** | `v0.4.6` | Android 8.0+ | [下载 APK（2.5 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.6-android.apk) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
+| **iOS** | `v0.4.2` | iOS 17.0+ | [官网指引（App Store 审核中）](https://touyin.xiaoyuboi.com/support/#ios) | — |
 
 <details>
 <summary>💡 <strong>Windows 首次打开提示「Windows 已保护你的电脑」（SmartScreen）怎么办？</strong></summary>
