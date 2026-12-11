@@ -1,10 +1,10 @@
 <div align="center">
   <br />
   <a href="https://touyin.xiaoyuboi.com/">
-    <img src="assets/app-icon.png" alt="投音 Touyin" width="96" height="96" />
+    <img src="assets/app-icon.png" alt="投音 CastTone" width="96" height="96" />
   </a>
 
-  <h1>投音 · Touyin</h1>
+  <h1>投音 · CastTone</h1>
 
   <p>
     <strong>把你的手机，瞬间变成电脑的无线 / USB 麦克风、无线音箱与随身语音输入器</strong>
@@ -36,7 +36,7 @@
 </div>
 
 > [!NOTE]
-> 本仓库为 **投音（Touyin）** 官方发布与用户反馈门户，负责托管桌面端（macOS / Windows）与 Android 安装包及版本更新日志，**不含软件源码**。遇到任何问题或有新想法，欢迎直接提交 [Issue](https://github.com/xiaoyuboi/touyin-releases/issues)。
+> 本仓库为 **投音（CastTone）** 官方发布与用户反馈门户，负责托管桌面端（macOS / Windows）与 Android 安装包及版本更新日志，**不含软件源码**。遇到任何问题或有新想法，欢迎直接提交 [Issue](https://github.com/xiaoyuboi/touyin-releases/issues)。
 
 ---
 
@@ -75,7 +75,7 @@
 | **Windows 安装版** | `v0.4.2` | Windows 10 / 11 (x64) | [下载 Setup.exe（23.8 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-setup.exe) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
 | **Windows 便携版** | `v0.4.2` | Windows 10 / 11 (免安装) | [下载 Portable.zip](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-portable.zip) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
 | **Android** | `v0.4.6` | Android 8.0+ | [下载 APK（2.5 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.6-android.apk) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
-| **iOS** | `v0.4.2` | iOS 17.0+ | [官网指引（App Store 审核中）](https://touyin.xiaoyuboi.com/support/#ios) | — |
+| **iOS** | `v1.0` | iOS 17.0+ | [App Store 下载（美区）](https://apps.apple.com/us/app/id6841104573) | — |
 
 <details>
 <summary>💡 <strong>Windows 首次打开提示「Windows 已保护你的电脑」（SmartScreen）怎么办？</strong></summary>
@@ -116,7 +116,7 @@ macOS 与 Windows 共享同一套高质感声学控制台界面，支持一键�
 
 ## 🧩 全平台能力对比
 
-| 功能特性 | macOS (`v0.4.2`) | Windows (`v0.4.2`) | iOS (`v0.4.2`) | Android (`v0.4.6`) |
+| 功能特性 | macOS (`v0.4.2`) | Windows (`v0.4.2`) | iOS (`v1.0`) | Android (`v0.4.6`) |
 | :--- | :---: | :---: | :---: | :---: |
 | 无线麦克风（48kHz + 电平表） | ✅ 自有公证驱动 | ✅ WASAPI 通道 | ✅ 锁屏保活 | ✅ 前台服务保活 |
 | 开麦自动接管 & 还原默认麦 | ✅ | ✅ | 协同控制 | 协同控制 |
