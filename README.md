@@ -75,7 +75,7 @@
 | **Windows 安装版** | `v0.4.2` | Windows 10 / 11 (x64) | [下载 Setup.exe（23.8 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-setup.exe) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
 | **Windows 便携版** | `v0.4.2` | Windows 10 / 11 (免安装) | [下载 Portable.zip](https://dl.yushu.ing/touyin/Touyin-0.4.2-win-x64-portable.zip) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
 | **Android** | `v0.4.6` | Android 8.0+ | [下载 APK（2.5 MB）](https://dl.yushu.ing/touyin/Touyin-0.4.6-android.apk) | [Releases](https://github.com/xiaoyuboi/touyin-releases/releases/latest) |
-| **iOS** | `v1.0` | iOS 17.0+ | [App Store 下载（美区）](https://apps.apple.com/us/app/id6841104573) | — |
+| **iOS** | `v1.0.1` | iOS 17.0+ | [App Store 下载（国区及全球）](https://apps.apple.com/app/id6841104573) | — |
 
 <details>
 <summary>💡 <strong>Windows 首次打开提示「Windows 已保护你的电脑」（SmartScreen）怎么办？</strong></summary>
